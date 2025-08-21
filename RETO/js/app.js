@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
         ? "flex"
         : "none";
   };
-//ocultar la vista
+
   const hideMenuOnResize = () => {
     mobileMenu.style.display = "none";
   };

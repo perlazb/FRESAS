@@ -237,17 +237,17 @@
     margin-bottom: 2rem;
 }
 
-/* Contenedor de las cards en grid */
+
 .songs.container .cards-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr); /* 4 columnas */
-    gap: 2rem; /* espacio uniforme entre cards */
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 2rem; 
     width: 100%;
-    justify-items: center; /* centra cada card en su columna */
+    justify-items: center; 
     margin-bottom: 2rem;
 }
 
-/* Estilo de cada card */
+
 .songs.container .card {
     display: flex;
     flex-direction: column;
@@ -259,15 +259,15 @@
     background-color: var(--white);
     box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
     border-radius: 10px;
-    transition: transform 0.3s ease, background-color 0.3s ease; /* animación */
-    cursor: pointer; /* cambia el cursor al pasar sobre la card */
+    transition: transform 0.3s ease, background-color 0.3s ease; 
+    cursor: pointer; 
 }
 
-/* Efecto hover */
+
 .songs.container .card:hover {
-    transform: translateY(-10px); /* sube la card */
-    background-color: #ffe6f0;   /* color de fondo al pasar mouse */
-    box-shadow: 0px 8px 20px rgba(0,0,0,0.2); /* sombra más grande */
+    transform: translateY(-10px); 
+    background-color: #ffe6f0;   
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.2); 
 }
 
 .songs.container .card img {
